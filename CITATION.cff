@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use OpenQMS in research or practice, please cite this software."
+title: "OpenQMS"
+type: software
+license: MIT
+version: 0.1.0
+authors:
+  - family-names: "Adil"
+    given-names: "Abdulaziz"
+repository-code: "https://github.com/mahyob3-cloud/OpenQMS"
